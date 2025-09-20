@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen">
+
+  <h1 class="text-3xl font-bold mb-4 text-green-600">🐍 Snake Game</h1>
+
+  <!-- Canvas -->
+  <canvas id="gameCanvas" width="400" height="400" class="border-4 border-gray-800 rounded-lg shadow-lg bg-white"></canvas>
+
+  <!-- Score -->
+  <p id="score" class="mt-4 text-xl font-semibold text-gray-700">Score: 0</p>
+
+  <!-- Buttons -->
+  <div class="mt-4 flex gap-4">
+    <button id="startBtn" class="px-6 py-2 bg-green-600 text-white font-bold rounded-lg shadow hover:bg-green-700 transition">
+      ▶️ Start
+    </button>
+    <button id="restartBtn" class="px-6 py-2 bg-red-600 text-white font-bold rounded-lg shadow hover:bg-red-700 transition">
+      🔄 Restart
+    </button>
+  </div>
+
+  <!-- Instructions -->
+  <p class="mt-2 text-gray-500 text-sm">Use ⬆️⬇️⬅️➡️ keys to move</p>
+
+  <script src="game.js"></script>
+</body>
+</html>
